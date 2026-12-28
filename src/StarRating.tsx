@@ -46,9 +46,7 @@ const StarRating: React.FC<StarRatingProps> = ({
   const [selectedValue, setSelectedValue] = useState(0);
   const unitValue = starUnitMap[unit];
   useEffect(() => {
-    if (initialRating !== 0) {
-      setSelectedValue(initialRating);
-    }
+    setSelectedValue(initialRating);
   }, [initialRating]);
 
   const handleStarMouseMove = (offsetX: number, index: number) => {
